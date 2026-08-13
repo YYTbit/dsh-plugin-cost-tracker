@@ -1,0 +1,7 @@
+- insert:
+    - id: cost-tracker
+      name: dsh-plugin-cost-tracker
+      inject: []
+      config:
+        enableInjection: true
+        budgetWarning: 5.0
